@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1500" viewBox="0 0 1500 1500" id="meta">
+  <defs>
+    <linearGradient id="linear-gradient" x1=".185" x2=".834" y1=".132" y2=".876" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#61b0fc"></stop>
+      <stop offset="1" stop-color="#0e6cd8"></stop>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1=".143" x2=".823" y1=".172" y2=".886" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#1269cc"></stop>
+      <stop offset="1" stop-color="#6ab7ff"></stop>
+    </linearGradient>
+    <filter id="Ellipse_1" width="1260" height="1260" x="120" y="123" filterUnits="userSpaceOnUse">
+      <feOffset dy="3"></feOffset>
+      <feGaussianBlur result="blur" stdDeviation="3"></feGaussianBlur>
+      <feFlood flood-opacity=".161"></feFlood>
+      <feComposite in2="blur" operator="in"></feComposite>
+      <feComposite in="SourceGraphic"></feComposite>
+    </filter>
+    <filter id="Path_18" width="1078" height="1078" x="211" y="221" filterUnits="userSpaceOnUse">
+      <feOffset dy="10"></feOffset>
+      <feGaussianBlur result="blur-2" stdDeviation="20"></feGaussianBlur>
+      <feFlood flood-color="#1e73d3" flood-opacity=".153"></feFlood>
+      <feComposite in2="blur-2" operator="in"></feComposite>
+      <feComposite in="SourceGraphic"></feComposite>
+    </filter>
+    <clipPath id="clip-Meta">
+      <rect width="1500" height="1500"></rect>
+    </clipPath>
+  </defs>
+  <g id="Meta" clip-path="url(#clip-Meta)">
+    <g filter="url(#Ellipse_1)">
+      <circle id="Ellipse_1-2" cx="621" cy="621" r="621" fill="url(#linear-gradient)" transform="translate(129 129)"></circle>
+    </g>
+    <g filter="url(#Path_18)">
+      <path id="Path_18-2" fill="url(#linear-gradient-2)" d="M479,0C743.544,0,958,214.456,958,479S743.544,958,479,958,0,743.544,0,479,214.456,0,479,0Z" transform="translate(271 271)"></path>
+    </g>
+    <g id="Group_30" transform="translate(478.616 484.108)">
+      <path id="Path_21" fill="#fff" d="M158.642,89.413C71.809,89.413,5.3,202.424,5.3,321.927c0,74.809,36.181,122.057,96.837,122.057,43.63,0,75.022-20.538,130.889-118.119,0,0,23.3-41.076,39.267-69.382l33.2-56.187c28.2-43.523,51.5-65.232,79.172-65.232,57.464,0,103.434,84.6,103.434,188.565,0,39.586-12.983,62.571-39.905,62.571-25.752,0-38.1-17.026-87.047-95.772L316.135,329.7c50.972,85.344,79.385,114.289,130.889,114.289,59.06,0,91.942-47.993,91.942-124.4,0-125.249-68-230.386-150.682-230.386-43.736,0-78,32.988-108.968,74.809l-34.372,50.44c-33.946,52.143-54.59,84.812-54.59,84.812-45.226,70.978-60.869,86.834-86.089,86.834-25.965,0-41.289-22.773-41.289-63.316,0-86.834,43.31-175.583,94.921-175.583Z"></path>
+      <path id="Path_22" fill="#fff" d="M282.189,203.256l-37.245,11.493c-33.946,52.143-54.59,84.812-54.59,84.812-45.226,70.978-60.869,86.834-86.089,86.834-25.965,0-41.289-22.773-41.289-63.316,0-86.834,43.31-175.583,94.921-175.583l.745-58C71.809,89.394,5.3,202.405,5.3,321.908c0,74.809,36.181,122.057,96.837,122.057,43.63,0,75.022-20.538,130.889-118.119,0,0,23.3-41.076,39.267-69.382Z" transform="translate(0 .019)"></path>
+      <path id="Path_23" fill="#fff" d="M306.937,329.789c50.972,85.344,79.385,114.182,130.889,114.182L439,386.188c-25.752,0-38.1-16.92-87.047-95.666-41.076-66.828-62.039-100.242-81.832-126.313C227.553,110.044,192.01,89.4,149.445,89.4l-.745,58c27.987,0,51.291,16.175,87.047,67.36,15,21.07,45.758,71.191,71.191,115.033Z" transform="translate(9.198 .013)"></path>
+      <path id="Path_24" fill="#fff" d="M276.406,164.209C233.841,110.044,198.3,89.4,155.627,89.4,113.593,89.4,76.348,115.9,49,156.76l41.076,42.033C107.208,167.827,130.3,147.5,155.095,147.5c27.987,0,51.079,15.962,86.834,67.147Z" transform="translate(2.803 .013)"></path>
+      <path id="Path_25" fill="#fff" d="M324,360.61c35.01,50.972,61.4,69.488,102.583,69.488,59.06,0,91.942-47.993,91.942-124.4l-50.866,4.044c0,39.586-12.983,62.571-39.905,62.571-20.751,0-32.882-11.067-62.571-56.825Z" transform="translate(20.441 13.886)"></path>
+    </g>
+  </g>
+</svg>
