@@ -63,7 +63,7 @@ function BrandIcon({ file }: { file: string }) {
 
     const active = useGravityStore.getState().active
     const t = (performance.now() - startTime.current) / 1000 + phase.current
-    const bottomY = -(6 - base.current.z) * Math.tan(25 * Math.PI / 180)
+    const bottomY = -(6 - base.current.z) * Math.tan(25 * Math.PI / 180) + 0.5
 
     _vec.copy(base.current)
     _vec.project(camera)
@@ -75,6 +75,7 @@ function BrandIcon({ file }: { file: string }) {
       if (!falling.current) {
         falling.current = true
         vy.current = 0
+        hovering.current = false
       }
 
       vy.current += 20 * delta
@@ -103,6 +104,7 @@ function BrandIcon({ file }: { file: string }) {
       if (falling.current) {
         falling.current = false
         vy.current = 0
+        hovering.current = false
         target.current.copy(originalPos.current)
       }
 

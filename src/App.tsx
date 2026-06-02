@@ -10,6 +10,7 @@ import { ResultsSection } from './components/results/ResultsSection'
 import { TestimonialsSection } from './components/testimonials/TestimonialsSection'
 import { ContactSection } from './components/contact/ContactSection'
 import { Footer } from './components/layout/Footer'
+import { ScratchGlowOverlay } from './components/effects/ScratchGlowOverlay'
 import { useMediaQuery } from './hooks/useMediaQuery'
 
 const PersistentHeroBg = lazy(() => import('./components/hero/PersistentHeroBg'))
@@ -24,6 +25,7 @@ function App() {
           <PersistentHeroBg />
         </Suspense>
       )}
+      <ScratchGlowOverlay />
       <ScrollProgressBar />
       <div className="relative min-h-screen z-[1] noise-bg">
         <Navbar />

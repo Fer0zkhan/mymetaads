@@ -10,13 +10,13 @@ export function PhoneFrame({ currentStep, isMobile }: PhoneFrameProps) {
   return (
     <div className="flex flex-col items-center mt-15">
       <motion.div
-        className={`relative ${isMobile ? 'w-[100px]' : 'w-[230px] md:w-[300px]'}`}
+        className={`relative ${isMobile ? 'w-[130px]' : 'w-[230px] md:w-[300px]'}`}
         animate={{ y: isMobile ? 0 : [0, -5, 0] }}
         transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
       >
         {/* Phone frame */}
         <div
-          className="relative rounded-[44px] overflow-hidden p-[3px]"
+          className={`relative ${isMobile ? 'rounded-[19px]' : 'rounded-[44px]'} overflow-hidden p-[3px]`}
           style={{
             background: [
               'linear-gradient(145deg,',
@@ -37,7 +37,7 @@ export function PhoneFrame({ currentStep, isMobile }: PhoneFrameProps) {
         >
           {/* Inner bezel */}
           <div
-            className="relative rounded-[41px] overflow-hidden"
+            className={`relative ${isMobile ? 'rounded-[18px]' : 'rounded-[41px]'} overflow-hidden`}
             style={{ backgroundColor: '#0a0a0a' }}
           >
             {/* Screen area */}
@@ -48,9 +48,9 @@ export function PhoneFrame({ currentStep, isMobile }: PhoneFrameProps) {
               </div>
 
               {/* Dynamic Island */}
-              <div className="absolute top-[10px] left-1/2 -translate-x-1/2 z-20">
+              <div className={`absolute left-1/2 -translate-x-1/2 z-20 ${isMobile ? 'top-[4px]' : 'top-[10px]'}`}>
                 <div
-                  className="relative w-[100px] h-[26px] rounded-[14px] flex items-center justify-center gap-3 px-3"
+                  className={`relative flex items-center justify-center gap-3 px-3 ${isMobile ? 'w-[45px] h-[12px] rounded-[6px]' : 'w-[100px] h-[26px] rounded-[14px]'}`}
                   style={{
                     background: [
                       'linear-gradient(180deg,',

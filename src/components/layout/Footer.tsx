@@ -4,8 +4,8 @@ import { useGravityStore } from '../../store/gravityStore'
 import { SITE } from '../../utils/constants'
 
 export function Footer() {
-  const triggerRef = useRef<HTMLDivElement>(null)
-  const isInView = useInView(triggerRef, { margin: '-100px' })
+  const containerRef = useRef<HTMLDivElement>(null)
+  const isInView = useInView(containerRef, { margin: '-100px' })
 
   useEffect(() => {
     useGravityStore.setState({ active: isInView })
@@ -15,8 +15,7 @@ export function Footer() {
     <footer className="relative overflow-hidden border-t border-theme">
       <div className="absolute inset-0 bg-gradient-to-b from-primary/70 via-primary/40 to-primary/70 pointer-events-none" />
       <div className="py-20 md:py-28 text-center px-6">
-        <p className="text-xs font-medium tracking-[0.3em] uppercase text-accent mb-6">Let's Build Something Great</p>
-        <div ref={triggerRef}>
+        <div ref={containerRef}>
           <motion.h2
             className="text-[clamp(2.5rem,10vw,8rem)] font-bold text-primary leading-[0.85] tracking-[-0.04em]"
             initial={{ opacity: 0, y: 60 }}
