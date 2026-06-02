@@ -49,7 +49,7 @@ export function ProcessCard({ step, title, description, className }: ProcessCard
       viewport={{ once: true, margin: '-80px' }}
       transition={{ duration: 0.7, ease: [0.25, 0.1, 0.25, 1] }}
     >
-      <div className="absolute -top-6 -right-6 text-[120px] font-bold text-primary/[0.03] select-none leading-none">
+      <div className="absolute -top-6 -right-1 text-[100px] font-bold text-primary/[0.03] select-none leading-none">
         {String(step).padStart(2, '0')}
       </div>
 

@@ -19,7 +19,7 @@ export function ParallaxText({ text, className = '', speed = 0.3 }: ParallaxText
   return (
     <div ref={ref} className={`relative overflow-hidden ${className}`}>
       <motion.p
-        className="text-[12vw] font-bold text-white/[0.02] leading-none select-none pointer-events-none"
+        className="text-[12vw] font-bold text-white/[0.04] leading-none select-none pointer-events-none"
         style={{ y }}
       >
         {text}
