@@ -19,6 +19,7 @@
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
     "react-intersection-observer": "^10.0.3",
+    "react-router-dom": "^7.16.0",
     "three": "^0.184.0",
     "zustand": "^5.0.14"
   },

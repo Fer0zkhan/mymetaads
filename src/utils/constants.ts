@@ -11,6 +11,7 @@ export const NAV_LINKS = [
   { label: 'Results', href: '#results' },
   { label: 'Testimonials', href: '#testimonials' },
   { label: 'Contact', href: '#contact' },
+  { label: 'News', href: '/news' },
 ]
 
 export const STATS = [

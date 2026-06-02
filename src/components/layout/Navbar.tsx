@@ -1,5 +1,6 @@
 import { motion, AnimatePresence } from 'framer-motion'
 import { useState } from 'react'
+import { Link, useLocation } from 'react-router-dom'
 import { NAV_LINKS, SITE } from '../../utils/constants'
 import { useScrollProgress } from '../../hooks/useScrollProgress'
 import { useTheme } from '../../hooks/useTheme'
@@ -10,6 +11,8 @@ export function Navbar() {
   const isScrolled = progress > 0.05
   const [mobileOpen, setMobileOpen] = useState(false)
   const { theme, toggleTheme } = useTheme()
+  const location = useLocation()
+  const isHome = location.pathname === '/'
 
   return (
     <motion.header
@@ -23,20 +26,36 @@ export function Navbar() {
       transition={{ duration: 0.8, ease: [0.25, 0.1, 0.25, 1] }}
     >
       <nav className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        <a href="#" className="text-xl font-bold text-primary tracking-tight">
+        <Link to="/" className="text-xl font-bold text-primary tracking-tight">
           <span className="text-gradient">{SITE.name}</span>
-        </a>
+        </Link>
 
         <div className="hidden md:flex items-center gap-8">
-          {NAV_LINKS.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className="text-sm text-secondary hover:text-primary transition-colors duration-300"
-            >
-              {link.label}
-            </a>
-          ))}
+          {NAV_LINKS.map((link) => {
+            const isActive = link.href === '/news' && location.pathname.startsWith('/news')
+            if (link.href.startsWith('/')) {
+              return (
+                <Link
+                  key={link.href}
+                  to={link.href}
+                  className={`text-sm transition-colors duration-300 ${
+                    isActive ? 'text-accent font-medium' : 'text-secondary hover:text-primary'
+                  }`}
+                >
+                  {link.label}
+                </Link>
+              )
+            }
+            return (
+              <a
+                key={link.href}
+                href={isHome ? link.href : `/${link.href}`}
+                className="text-sm text-secondary hover:text-primary transition-colors duration-300"
+              >
+                {link.label}
+              </a>
+            )
+          })}
 
           <button
             onClick={toggleTheme}
@@ -104,16 +123,33 @@ export function Navbar() {
             transition={{ duration: 0.3 }}
           >
             <div className="px-6 py-6 flex flex-col gap-4">
-              {NAV_LINKS.map((link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  className="text-sm text-secondary hover:text-primary transition-colors py-2"
-                  onClick={() => setMobileOpen(false)}
-                >
-                  {link.label}
-                </a>
-              ))}
+              {NAV_LINKS.map((link) => {
+                const isActive = link.href === '/news' && location.pathname.startsWith('/news')
+                if (link.href.startsWith('/')) {
+                  return (
+                    <Link
+                      key={link.href}
+                      to={link.href}
+                      className={`text-sm transition-colors py-2 ${
+                        isActive ? 'text-accent font-medium' : 'text-secondary hover:text-primary'
+                      }`}
+                      onClick={() => setMobileOpen(false)}
+                    >
+                      {link.label}
+                    </Link>
+                  )
+                }
+                return (
+                  <a
+                    key={link.href}
+                    href={isHome ? link.href : `/${link.href}`}
+                    className="text-sm text-secondary hover:text-primary transition-colors py-2"
+                    onClick={() => setMobileOpen(false)}
+                  >
+                    {link.label}
+                  </a>
+                )
+              })}
               <MagneticButton variant="primary" className="!w-full justify-center">
                 Book a Call
               </MagneticButton>
